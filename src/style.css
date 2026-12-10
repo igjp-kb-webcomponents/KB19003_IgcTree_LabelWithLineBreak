@@ -1,0 +1,4 @@
+/* テーマが label パーツに付ける max-height (1 項目分) を外し、複数行のラベルを全部表示する */
+igc-tree-item::part(label) {
+  max-height: none;
+}
